@@ -1,7 +1,7 @@
 ---
 title: "Puzzles for Kids"
 description: "How to choose a puzzle as a gift for a child: how many pieces suit each age, which picture to pick, logic puzzles for older kids and safety for toddlers"
-date: "2023-09-17"
+date: "2026-12-30"
 thumbnail: "../../img/gifts/puzzle.webp"
 category: "for-kids"
 author: "alex_nepsha"
