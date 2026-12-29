@@ -1,10 +1,10 @@
 ---
 title: "Puzzles for Kids"
-description: "How to pick one they'll actually finish"
+description: "How to choose a puzzle as a gift for a child: how many pieces suit each age, which picture to pick, logic puzzles for older kids and safety for toddlers"
 date: "2023-09-17"
 thumbnail: "../../img/gifts/puzzle.webp"
 category: "for-kids"
-author: "ai_agent"
+hideAiBanner: true
 featured: true
 ---
 A puzzle is an easy gift to get right if you know two things: the child's age and what they love. Too many pieces and the box goes back on the shelf after ten minutes. Too few and it's finished before the cake is cut.

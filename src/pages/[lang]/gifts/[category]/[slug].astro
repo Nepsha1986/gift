@@ -90,7 +90,7 @@ const breadcrumbs = [
     <GiftList gifts={categoryGifts} activeGiftSlug={activeGiftSlug}/>
   </div>
 
-  { !entry.data?.author && <AIPostBanner lang={lang} />}
+  { !entry.data?.author && !entry.data?.hideAiBanner && <AIPostBanner lang={lang} />}
 </Layout>
 
 <style lang="scss">

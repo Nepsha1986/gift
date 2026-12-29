@@ -29,6 +29,8 @@ const giftsCollection = defineCollection({
       date: z.string(),
       category: GiftCategory.optional(),
       featured: z.boolean().optional().default(false),
+      // Hides the "generated with AI" banner shown on gifts without an author
+      hideAiBanner: z.boolean().optional().default(false),
       modules: z.array(z.string()).optional(),
     }),
 });
