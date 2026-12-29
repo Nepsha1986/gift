@@ -4,7 +4,7 @@ description: "How to choose a puzzle as a gift for a child: how many pieces suit
 date: "2023-09-17"
 thumbnail: "../../img/gifts/puzzle.webp"
 category: "for-kids"
-hideAiBanner: true
+author: "alex_nepsha"
 featured: true
 ---
 A puzzle is an easy gift to get right if you know two things: the child's age and what they love. Too many pieces and the box goes back on the shelf after ten minutes. Too few and it's finished before the cake is cut.
