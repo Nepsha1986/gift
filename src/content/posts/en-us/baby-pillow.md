@@ -2,21 +2,22 @@
 title: "Choosing the Right Baby Pillow: A Guide for Parents"
 description: "When does a child actually need a pillow, what should it be made of, and what should you check in the store? The essentials in plain language, minus the marketing promises."
 author: "alex_nepsha"
-date: "2024-02-12"
+date: "2026-12-31"
 thumbnail: ../../img/posts/baby_cotton_pillow.webp
 ---
 
-Good sleep is the foundation of a healthy, happy little one (and of rested parents). A pillow may seem like a small detail, but it affects both comfort and safety. Here's when your child really needs one and how to pick the right one.
+Plenty of parents buy a pillow along with the crib, before the baby is even born. It won't be needed for about two years. Here's why, and how to choose one when the time comes.
 
 ### 1. Age Comes First
 
-- **No pillow before 12 months.** Pediatricians recommend putting babies to sleep on a firm, flat mattress with no pillows, blankets or toys in the crib. This lowers the risk of sudden infant death syndrome (SIDS).
-- **The first pillow usually comes around age 2**, when your child moves to a bigger bed and sleeps without rolling all over it. Follow your child's lead: if they're comfortable without one, there's no need to hurry.
+- **Babies don't need a pillow, and it isn't safe.** Pediatricians recommend a firm, flat mattress with no pillows, blankets or toys in the crib. This lowers the risk of suffocation and sudden infant death syndrome (SIDS).
+- **Skip head-shaping pillows, too.** The FDA warns that they can contribute to suffocation and don't treat flat head syndrome. If your baby's head shape worries you, see the pediatrician.
+- **The first pillow usually comes after age 2.** Follow your child's lead: if they're comfortable without one, there's no need to hurry.
 
 ### 2. Materials
 
-- Choose a **hypoallergenic fill** such as polyester fiber, latex or buckwheat hulls. Down and feathers often trigger allergies and don't hold up well in the wash.
-- Look for a cover in **natural, breathable fabric** — cotton, sateen or bamboo — so your child's head doesn't overheat.
+- Choose a **hypoallergenic fill** such as polyester fiber. Avoid latex if there's an allergy. Down is too soft for a toddler and harder to wash. Save buckwheat pillows for later: if a seam opens, small hulls end up in the bed.
+- Look for a cover in **breathable fabric**, such as cotton or sateen. Kids sweat more on synthetics.
 
 ### 3. Size and Height
 
@@ -31,7 +32,7 @@ Good sleep is the foundation of a healthy, happy little one (and of rested paren
 ### 5. Easy Care
 
 - Look for a **removable zippered cover** that's machine washable. Even better if the whole pillow can be washed at 40–60 °C (104–140 °F).
-- Keep a spare pillowcase on hand — milk, juice and drool are an unavoidable part of childhood.
+- Keep a spare pillowcase on hand. You'll need it the first night your kid has a runny nose.
 
 ### 6. Safety
 
@@ -42,6 +43,10 @@ Good sleep is the foundation of a healthy, happy little one (and of rested paren
 
 If your child has developmental concerns, posture issues or frequent allergies, talk to your pediatrician before choosing a pillow. Orthopedic models generally aren't necessary unless a doctor recommends one.
 
+## If It's a Gift
+
+Don't give a pillow to a newborn, however cute it is. Ask the parents what they're missing, or look at [educational toys](/en-us/gifts/for-kids/educational-toys) for the right age. An older child will like a pillow more if they chose the pillowcase.
+
 ## The Bottom Line
 
-Babies under one year don't need a pillow at all. After that, choose a low, supportive, hypoallergenic pillow with a removable cover and no small parts. And trust your best guide — your child: if they sleep soundly and wake up happy, you got it right.
+Hold off on a pillow until age 2. After that, choose a low, supportive, hypoallergenic pillow with a removable cover and no small parts. If your child kicks it onto the floor every night, put it away and try again in a couple of months.

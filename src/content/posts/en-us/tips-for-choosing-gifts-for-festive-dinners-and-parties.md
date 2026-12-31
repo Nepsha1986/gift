@@ -1,39 +1,63 @@
 ---
-title: "Tips for Choosing Gifts for Festive Dinners and Parties"
-description: "Tips for choosing gifts that can be brought to a festive dinner or party."
-author: "polina_gordienko"
-date: "2024-02-24"
+title: "What to Bring to a Dinner Party (When They Say \"Just Bring Yourself\")"
+description: "Easy host gifts for dinners, birthdays, New Year's Eve and Easter, plus the unwritten rules about wine and flowers and a few things to leave at home"
+author: "alex_nepsha"
+date: "2026-12-31"
 thumbnail: ../../img/posts/celebration_party_champaign.webp
 ---
 
-You have been invited to the home of your close ones or friends, and you don't know what to bring to the festive table? No problem! In this article, we will explore various gift options and surprises, as well as tips for selecting treats.
+You asked what to bring and got "Nothing, just bring yourself!" Showing up empty-handed feels wrong. So does being the third person with a cheesecake. Here's a way out.
 
-Often, when we go to someone's house, we don't know what to give the hosts. Some immediately know what to bring – it could be dishes, good alcohol, or homemade snacks. But these choices are often cliché. After all, you want to surprise people by giving them pleasant emotions!
+## Ask Again, but Be Specific
 
-Festive dinners and parties are the perfect time for exchanging gifts and showing care to the hosts. However, choosing the right gift can be a challenging task.
+"What can I bring?" gets a polite answer. "Should I bring dessert or drinks?" gets an honest one. Sometimes what they need is ice, bread or two folding chairs, and that counts.
 
-### Factors to Consider When Choosing Gifts:
+While you're at it, find out how many people are coming, whether anyone has allergies and whether there will be kids.
 
-- **Do the hosts drink alcohol:** Perhaps, you are visiting for the first time and don't have this information. To avoid any awkward situations, find out if it would be appropriate to give good whiskey or collectible wine.
+## If They Still Won't Tell You
 
-- **Interior of the house:** If you've decided to gift a decorative figurine or painting, you should understand that it should appeal to the hosts. Your taste should align with the preferences of your friends if you want it to genuinely please them.
+Bring something that can be eaten tonight or saved for later. Your hosts have planned a menu, and they don't owe your gift a spot on the table.
 
-- **Taste preferences:** If you decide to bring a snack or a dish prepared by you, you should know if there are any allergies to the components of that dish and whether the hosts like a particular product.
+- **Breakfast for tomorrow.** Good muffins, jam, a bag of coffee. Nobody wants to cook the morning after a party.
+- **Olive oil, honey or nice salt.** Pick one a step up from what they'd buy for themselves.
+- **Cheese and crackers.** No oven, no prep, no hunting for a serving bowl.
+- **Fruit that's already washed.** It's a small thing, and the person in the kitchen will notice.
+- **Tea or chocolate.** Not exciting, but safe when you don't know them well.
 
-- **Context of the celebration:** Consider the character and theme of the event. For example, different gifts would be suitable for a New Year's Eve than for a birthday or an Easter dinner. Flowers might be appropriate for a birthday, while unusual pastries and snacks might be suitable for an Easter meal.
+If you cook, bring the dish finished and in a container you don't need back. Does it need forty minutes in the oven? Say so ahead of time, because the oven is probably taken.
 
-- **Number of guests:** This is also a crucial factor when choosing a gift. If the celebration gathers a large number of guests, the gift may need to be versatile or supplemented with several copies. If there are children in the house, it's advisable to pay attention to them too.
+## About the Wine
 
-### What Not to Give or Bring as Gifts?
+Bring a bottle if you know they drink. If you aren't sure, ask a mutual friend or pick up something good without alcohol. People drive, people are expecting, and people quit without announcing it.
 
-- Once you've decided on the gift, it's worth checking if it falls into the category of items not recommended to bring as gifts. For instance, kitchenware, especially knives, is often on that list.
+Don't be hurt if your bottle goes straight into a cabinet. It was a gift, not an order for the table. If you're hoping to share it tonight, bring white or sparkling already chilled.
 
-- **Personal gifts:** Any surprises related to personal or intimate themes can cause confusion, which, in turn, can spoil relationships.
+## About the Flowers
 
-- **Inappropriate items:** This includes noisy toys for children. They can disrupt the atmosphere and interfere with a good time.
+A loose bouquet means your host has to stop, find a vase and trim stems while something is burning. Bring a small arrangement that's already in a jar, or offer to take care of it yourself.
 
-- **Gifts that can cause allergies:** This applies not only to foods but also to flowers and animals. Some may be accustomed to giving surprise kittens or puppies (for example, for a housewarming). Such a "surprise" may be entirely inappropriate, as your friends may not be ready for it.
+If they have a cat, no lilies. Even a little can kill a cat.
 
-By excluding these gift categories from your choices, you can give something appropriate, pleasant, and thoughtfully selected, enhancing the festive atmosphere and bringing joy to the hosts.
+## It Depends on the Party
 
-If you are going to someone's house, it's essential to inquire about the hosts' preferences in advance – sometimes it's better to ask beforehand, as people may already have a list of what they need. In America and Europe, this trend is called a "wish list," where people gather all the necessary items in a smartphone app or simply write a list, and friends and invited people choose what to give at their discretion. This has become popular for a long time and is already deeply ingrained in our culture. Typically, gifts on such a "wish list" have different price policies, allowing each invitee to feel comfortable.
+- **A birthday.** The gift is for the birthday person, and food is extra. If you're chipping in as a group, sort it out a week ahead and not in the elevator.
+- **New Year's Eve.** Everyone brings champagne. Bring a game for a crowd, party hats or breakfast for January 1.
+- **Easter.** The ham is covered. Offer a side, some good bread or something pretty [for the table](/en-us/gifts/for-women/tableware-for-serving-for-women).
+- **A potluck.** Sign up early and bring what you signed up for, with its own serving spoon.
+- **A housewarming.** That one has its own rules, and we wrote [a separate guide](/en-us/posts/housewarming-what-to-give).
+- **Just a party.** Ice, cups, something salty. The ice always runs out first.
+
+## If There Are Kids
+
+Bring them their own little thing. Stickers, a coloring book or a [puzzle](/en-us/gifts/for-kids/puzzle) can buy the adults half an hour to eat while the food is hot. Two kids? Two of the same. Leave the drum and the slime at the store.
+
+## What to Leave at Home
+
+- **Decor you picked to your own taste.** They'll have to put it out every time you visit. If you're set on it, read [how to choose home decor](/en-us/gifts/for-women/home-decor) first.
+- **Perfume or skin care.** Too personal for a dinner.
+- **A kitten, a puppy or a goldfish.** Even if you're sure they've always wanted one.
+- **An extra guest nobody knew about.** Text first. It's the one surprise hosts really can't absorb.
+
+## One Last Thing
+
+Don't arrive early. Your hosts are using those fifteen minutes to change. And the next day, send a text about something you really liked. "Can I get that duck recipe?" beats another box of chocolates.
