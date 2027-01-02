@@ -1,33 +1,75 @@
 ---
-title: "Escape Room Experience"
-description: "An intriguing gift for enthusiasts of puzzles and adventures"
-date: '2023-09-18'
+title: "An Escape Room as a Gift for a Teen"
+description: "How to give a teenager an escape room: what it costs, how much to put on the gift card, age rules, scary or not, and the safety question to ask before you book"
+date: "2027-01-01"
 thumbnail: "../../img/gifts/escape_room.webp"
 category: "for-teens"
+author: "alex_nepsha"
 featured: true
 ---
-Looking for a gift that combines excitement, teamwork, and the thrill of solving puzzles? An escape room experience is the perfect choice! Whether you're shopping for an adventure-loving friend, a family looking for a unique outing, or a special someone seeking a memorable date, escape rooms offer an unforgettable adventure.
+Teenagers are hard to shop for, and an escape room gets around most of the problem. There's no size to guess and nothing to return. What they get is an hour with their friends and something to argue about on the way home. You do need to sort out a few details first, mainly who's coming, how old they are and how much fright they can take.
 
-## Why choose an escape room experience as a gift?
+## Ask Around First
 
-An escape room experience offers a captivating array of reasons that make it a fantastic gift choice:
+**Who would they bring?** Nobody does an escape room alone. If your teen just changed schools, a gift card for a group can sting a little. Offer to go with them, or send a sibling.
 
-- **Team Bonding:** Escape rooms are designed for teamwork, making them an ideal activity for friends, families, or couples. Strengthen your bonds as you work together to solve challenges.
+**Do they like being scared?** Some kids love horror. Others go along with it and hate every minute. A friend will give you a straighter answer than your teen will.
 
-- **Puzzle Solving:** Test your wits with a variety of puzzles, riddles, and brain teasers. Every step brings you closer to unraveling the mystery and escaping the room.
+**Which rooms have they done?** A room is only good once, because after that they know the answers. For a regular, get a gift card and let them pick.
 
-- **Immersive Storytelling:** Escape rooms often have engaging narratives that immerse you in a world of intrigue, suspense, or adventure. It's like stepping into your own action movie.
+## Book a Date or Buy a Gift Card?
 
-- **Adrenaline Rush:** The countdown clock adds an extra layer of excitement as you race against time to solve puzzles and escape. The thrill is real!
+Book a date if it's for a party. Our guide to [planning a teen's birthday](/en-us/posts/how-to-organize-a-celebration-for-a-teenager) covers the rest of the day.
 
-- **Sense of Achievement:** Successfully escaping an escape room brings a tremendous sense of accomplishment and euphoria. It's an achievement to remember.
+Otherwise a gift card is easier on everyone. By [federal rules](https://www.ftc.gov/news-events/press-releases/2010/11/ftc-has-gift-card-tips-holiday-buying), money on a gift card can't expire for at least five years. A discount deal or a promotional voucher may run out much sooner, so read the small print on those.
 
-- **Variety of Themes:** Escape rooms come in various themes, from historical mysteries to sci-fi adventures. You can choose an experience that matches your interests.
+Check where it works, too. A chain's card isn't always good at every location. Escapology's, for one, can only be used at the venue that sold it.
 
-- **Unforgettable Memories:** Escape rooms create lasting memories and stories to share for years to come. It's a unique experience that sparks conversation and laughter.
+## What It Costs
 
-By choosing an escape room experience as a gift, you're not just providing entertainment; you're offering an opportunity to embark on an exhilarating journey filled with suspense, collaboration, and triumph.
+Most US escape rooms charge per person. The booking site Morty looked at about 7,400 US bookings and [found a median of $44.99 a head](https://morty.app/blog/how-much-do-escape-rooms-cost) before taxes and fees. Pairs paid about $48 each. Groups of five or six paid about $43. Friday nights and weekends often cost more.
 
-So, whether your gift is for a group of friends seeking adventure, a couple looking for a memorable date night, or anyone craving a heart-pounding challenge, an escape room experience is a present that promotes excitement, teamwork, and the creation of unforgettable memories.
+So a team of four comes to around $180. You don't have to cover everybody, but put enough on the card for two. Otherwise your teen has to talk a friend into paying full price.
 
-Choose an escape room experience as a gift, and get ready to unlock thrills, laughter, and the joy of overcoming challenges together.
+## Can Teens Go Without an Adult?
+
+It depends on the venue and sometimes on the room. At [Trapped!](https://trapped.com/faq), for example, anyone 12 or under needs an adult with them, and some rooms raise that to under 14. Other places set their own limits, so call.
+
+If an adult is required, ask whether that means playing or just waiting in the lobby. A 13-year-old will care a lot about the answer. Ask about waivers as well. Parents of the other kids may have to sign one before the day.
+
+## Picking the Room
+
+**First-timers** do best with an adventure or a mystery at medium difficulty. Save the hardest room in the building for later.
+
+**Horror fans** may want live actors. Find out whether the actors touch players or split up the group, and make sure everyone has agreed to it, not just the loudest kid.
+
+**A big group** should split up. Put eight people in a room made for four and half of them will stand around. Two teams in two rooms can compare times afterward.
+
+**Anyone who hates tight spaces** should tell the venue when booking. Staff know which rooms are open and which ones involve crawling.
+
+## Five Questions for the Venue
+
+1. Can players open the door from the inside, without a key and without staff? [Escapology](https://www.escapology.com/en/columbia-sc/faqs) and Trapped!, for example, say they never lock players in. This matters more than the theme. If the answer is vague, go elsewhere.
+2. Is someone watching the whole game, and how do players reach them?
+3. Is the booking private? Some venues fill empty spots with strangers.
+4. Are there strobe lights, fog or sudden loud noises? Ask if anyone in the group has epilepsy or asthma.
+5. What happens if a kid gets sick and you need to move the date?
+
+## Wrapping It
+
+A gift card in an envelope is a bit flat. Lock it in a small box with a combination lock and hide the digits around the house. Three or four clues are plenty. Our [treasure hunt guide](/en-us/gifts/for-kids/treasure-hunt) was written with younger kids in mind, but the setup works for teens if you make the riddles meaner.
+
+## When to Skip It
+
+Some teens hate being rushed, and a ticking clock will ruin the fun. They may prefer puzzles at their own pace, so try a [board game](/en-us/gifts/for-teens/board-game). If yours would rather be outdoors, look at [adventure gifts](/en-us/gifts/for-teens/adventure-experience-for-teens).
+
+## Common Questions
+
+**How long does it take?**
+The game itself usually runs 60 to 90 minutes. Allow extra time for the briefing and the group photo.
+
+**How many people do you need?**
+Two can play many rooms, but beginners have an easier time with three or four.
+
+**What if they don't get out?**
+Nothing bad happens. The game master gives hints along the way and will usually explain what they missed. It's worth mentioning to a kid who hates to lose.
